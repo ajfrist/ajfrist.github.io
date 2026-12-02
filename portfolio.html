@@ -18,135 +18,165 @@
         </div>
     </nav>
     <main>
-        <div class="section-header">
-            <svg class="icon" fill="currentColor" viewBox="0 0 24 24">
-                <path d="M20 6h-4V4c0-1.11-.89-2-2-2h-4c-1.11 0-2 .89-2 2v2H4c-1.11 0-1.99.89-1.99 2L2 19c0 1.11.89 2 2 2h16c1.11 0 2-.89 2-2V8c0-1.11-.89-2-2-2zm-6 0h-4V4h4v2z"/>
-            </svg>
-            <h2>Portfolio</h2>
-        </div>
-        <div class="projects-grid">
-            <div class="project-card" style="border-top: 6px solid #3b82f6;">
-                <div class="project-content">
-                    <div class="project-title">
-                        <h3>ARISE Exercise Assistant</h3>
-                        <a href="https://github.com/BlueJayADAL/SCARP25_ARISE" target="_blank">
-                            <img src="/global-media/github_image.svg" alt="GitHub" class="social-icon github-social-button" title="View on GitHub" />
-                        </a>
+        <section id="publications">
+            <div class="section-header">
+                <svg class="icon" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+                    <path d="M19 2H8c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h11c1.1 0 2-.9 2-2V4c0-1.1-.9-2-2-2zm-1 14H9v-2h9v2zm0-4H9v-2h9v2zm0-4H9V6h9v2zM4 6H2v14c0 1.1.9 2 2 2h13v-2H4V6z"/>
+                </svg>
+                <h2>Publications</h2>
+            </div>
+            <div class="publications-list">
+                <article class="publication-card">
+                    <p class="publication-citation">
+                        A. Roop and A. Frist,
+                        <a href="https://doi.org/10.1145/3774748.3787752" target="_blank" rel="noopener noreferrer">“ARISE: Real-Time Multi-Modal AI for Senior Wellness on Edge Devices”</a>,
+                        ACM Student Research Competition, 48th IEEE/ACM International Conference on Software Engineering (ICSE 2026), Rio de Janeiro, Brazil, April 2026.
+                    </p>
+                    <p class="publication-note">
+                        Poster Presentation — ACM Student Research Competition, ICSE 2026, Rio de Janeiro, Brazil, April 2026.
+                    </p>
+                </article>
+                <article class="publication-card">
+                    <p class="publication-citation">
+                        P. Li, A. Roop, A. Frist, J. Wang, and J. Huertas,
+                        “ARISE: Adaptive Multimodal Orchestration for Real-Time Conversational Health Agents on Heterogeneous Edge Platforms,”
+                        26th IEEE International Conference on Software Quality, Reliability, and Security (QRS 2026), Special Track on Dependable IoT and Edge Software Systems, Florence, Italy, July 2026.
+                    </p>
+                </article>
+            </div>
+        </section>
+
+        <section id="Projects">
+            <div class="section-header">
+                <svg class="icon" fill="currentColor" viewBox="0 0 24 24">
+                    <path d="M20 6h-4V4c0-1.11-.89-2-2-2h-4c-1.11 0-2 .89-2 2v2H4c-1.11 0-1.99.89-1.99 2L2 19c0 1.11.89 2 2 2h16c1.11 0 2-.89 2-2V8c0-1.11-.89-2-2-2zm-6 0h-4V4h4v2z"/>
+                </svg>
+                <h2>Projects</h2>
+            </div>
+            <div class="projects-grid">
+                <div class="project-card" style="border-top: 6px solid #3b82f6;">
+                    <div class="project-content">
+                        <div class="project-title">
+                            <h3>ARISE Exercise Assistant</h3>
+                            <a href="https://github.com/BlueJayADAL/SCARP25_ARISE" target="_blank">
+                                <img src="/global-media/github_image.svg" alt="GitHub" class="social-icon github-social-button" title="View on GitHub" />
+                            </a>
+                        </div>
+                        <p class="project-description">Uses computer vision and language models to assist with exercise form and tracking.</p>
+                        <div class="tech-tags">
+                            <img src="/global-media/python_image.png" alt="Python" class="skill-img" title="Python" />
+                            <img src="/global-media/react_image.png" alt="React" class="skill-img" title="React" />
+                            <img src="/global-media/restapi_image.png" alt="RestAPI" class="skill-img" title="RestAPI" />
+                            <img src="/global-media/opencv_image.png" alt="OpenCV" class="skill-img" title="OpenCV" />
+                        </div>
                     </div>
-                    <p class="project-description">Uses computer vision and language models to assist with exercise form and tracking.</p>
-                    <div class="tech-tags">
-                        <img src="/global-media/python_image.png" alt="Python" class="skill-img" title="Python" />
-                        <img src="/global-media/react_image.png" alt="React" class="skill-img" title="React" />
-                        <img src="/global-media/restapi_image.png" alt="RestAPI" class="skill-img" title="RestAPI" />
-                        <img src="/global-media/opencv_image.png" alt="OpenCV" class="skill-img" title="OpenCV" />
+                </div>
+                <div class="project-card" style="border-top: 6px solid #06b6d4;">
+                    <div class="project-content">
+                        <div class="project-title">
+                            <h3>EmoTracker</h3>
+                            <a href="https://github.com/MSmit99/EmoTracker" target="_blank">
+                                <img src="/global-media/github_image.svg" alt="GitHub" class="social-icon github-social-button" title="View on GitHub" />
+                            </a>
+                        </div>
+                        <p class="project-description">Multi-modal emotion recognition and tracking application, combing computer vision, SER, and NLP through ensemble methods.</p>
+                        <div class="tech-tags">
+                            <img src="/global-media/python_image.png" alt="Python" class="skill-img" title="Python" />
+                            <img src="/global-media/jupyter_image.png" alt="Jupyter" class="skill-img" title="Jupyter" />
+                            <img src="/global-media/tensorflow_image.png" alt="TensorFlow (Keras)" class="skill-img" title="TensorFlow (Keras)" />
+                        </div>
+                    </div>
+                </div>
+                <div class="project-card" style="border-top: 6px solid #10b981;">
+                    <div class="project-content">
+                        <div class="project-title">
+                            <h3>Handwriting Gen</h3>
+                            <a href="https://github.com/ajfrist/HandwritingGen" target="_blank">
+                                <img src="/global-media/github_image.svg" alt="GitHub" class="social-icon github-social-button" title="View on GitHub" />
+                            </a>
+                        </div>
+                        <p class="project-description">Machine Learning application using cubic splines to recognize and synthesize user handwritten characters.</p>
+                        <div class="tech-tags">
+                            <img src="/global-media/react_image.png" alt="React" class="skill-img" title="React" />
+                            <img src="/global-media/python_image.png" alt="Python" class="skill-img" title="Python" />
+                            <img src="/global-media/javascript_image.svg" alt="JavaScript" class="skill-img" title="JavaScript" />
+                            <img src="/global-media/restapi_image.png" alt="RestAPI" class="skill-img" title="RestAPI" />
+                        </div>
+                    </div>
+                </div>
+                <div class="project-card" style="border-top: 6px solid #26d33d;">
+                    <div class="project-content">
+                        <div class="project-title">
+                            <h3>MyLife Member Services Application (contributor)</h3>
+                            <a href="https://github.com/MyLife-Services/mylife-maht" target="_blank">
+                                <img src="/global-media/github_image.svg" alt="GitHub" class="social-icon github-social-button" title="View on GitHub" />
+                            </a>
+                        </div>
+                        <p class="project-description">Serves as an orchestrated agent for users to preserve human experiences and memories for future generations.</p>
+                        <div class="tech-tags">
+                            <img src="/global-media/azure_image.svg" alt="Azure" class="skill-img" title="Azure" />
+                            <img src="/global-media/javascript_image.svg" alt="JavaScript" class="skill-img" title="JavaScript" />
+                            <img src="/global-media/nodejs_image.svg" alt="Node.js" class="skill-img" title="Node.js" />
+                            <img src="/global-media/openai_image.png" alt="OpenAI SDK" class="skill-img" title="OpenAI SDK" />
+                            <img src="/global-media/mcp_image.svg" alt="Model Context Protocol" class="skill-img" title="Model Context Protocol" />
+                            
+                            
+                        </div>
+                    </div>
+                </div>
+                <div class="project-card" style="border-top: 6px solid #b3e227;">
+                    <div class="project-content">
+                        <div class="project-title">
+                            <h3>BINGO Tracker</h3>
+                            <a href="https://github.com/ajfrist/BingoTracker" target="_blank">
+                                <img src="/global-media/github_image.svg" alt="GitHub" class="social-icon github-social-button" title="View on GitHub" />
+                            </a>
+                        </div>
+                        <p class="project-description">Android vision application for scanning and tracking BINGO card progress during multi-card BINGO games.</p>
+                        <div class="tech-tags">
+                            <img src="/global-media/react_native_image.png" alt="React Native" class="skill-img" title="React Native" />
+                            <img src="/global-media/typescript_image.png" alt="TypeScript" class="skill-img" title="TypeScript" />
+                            <img src="/global-media/mlkit_image.png" alt="ML Kit" class="skill-img" title="ML Kit" />
+                        </div>
+                    </div>
+                </div>
+                <div class="project-card" style="border-top: 6px solid #bba922;">
+                    <div class="project-content">
+                        <div class="project-title">
+                            <h3>Basketball Matchup Predictor</h3>
+                            <a href="https://github.com/kebodmk/Landmark-Conference-Prediction-Model" target="_blank">
+                                <img src="/global-media/github_image.svg" alt="GitHub" class="social-icon github-social-button" title="View on GitHub" />
+                            </a>
+                        </div>
+                        <p class="project-description">Predicts outcomes of basketball matchups in the Landmark Conference using statistical models and machine learning.</p>
+                        <div class="tech-tags">
+                            <img src="/global-media/python_image.png" alt="Python" class="skill-img" title="Python" />
+                            <img src="/global-media/jupyter_image.png" alt="Jupyter" class="skill-img" title="Jupyter" />
+                            <img src="/global-media/scikitlearn_image.png" alt="Scikit-learn" class="skill-img" title="Scikit-learn" />
+                            
+                            
+                        </div>
+                    </div>
+                </div>
+                <div class="project-card" style="border-top: 6px solid #bb7122;">
+                    <div class="project-content">
+                        <div class="project-title">
+                            <h3>Arduino Drone</h3>
+                            <a href="https://github.com/ajfrist/BasicDrone" target="_blank">
+                                <img src="/global-media/github_image.svg" alt="GitHub" class="social-icon github-social-button" title="View on GitHub" />
+                            </a>
+                        </div>
+                        <p class="project-description">Arduino drone with flight control and stabilization using LoRa transceivers.</p>
+                        <div class="tech-tags">
+                            <img src="/global-media/cplusplus_image.png" alt="C++" class="skill-img" title="C++" />
+                            <img src="/global-media/arduino_image.png" alt="Arduino" class="skill-img" title="Arduino" />
+                            <img src="/global-media/blender_image.png" alt="Blender" class="skill-img" title="Blender" />
+                            <img src="/global-media/cura_image.png" alt="Cura" class="skill-img" title="Cura" />
+                        </div>
                     </div>
                 </div>
             </div>
-            <div class="project-card" style="border-top: 6px solid #06b6d4;">
-                <div class="project-content">
-                    <div class="project-title">
-                        <h3>EmoTracker</h3>
-                        <a href="https://github.com/MSmit99/EmoTracker" target="_blank">
-                            <img src="/global-media/github_image.svg" alt="GitHub" class="social-icon github-social-button" title="View on GitHub" />
-                        </a>
-                    </div>
-                    <p class="project-description">Multi-modal emotion recognition and tracking application, combing computer vision, SER, and NLP through ensemble methods.</p>
-                    <div class="tech-tags">
-                        <img src="/global-media/python_image.png" alt="Python" class="skill-img" title="Python" />
-                        <img src="/global-media/jupyter_image.png" alt="Jupyter" class="skill-img" title="Jupyter" />
-                        <img src="/global-media/tensorflow_image.png" alt="TensorFlow (Keras)" class="skill-img" title="TensorFlow (Keras)" />
-                    </div>
-                </div>
-            </div>
-            <div class="project-card" style="border-top: 6px solid #10b981;">
-                <div class="project-content">
-                    <div class="project-title">
-                        <h3>Handwriting Gen</h3>
-                        <a href="https://github.com/ajfrist/HandwritingGen" target="_blank">
-                            <img src="/global-media/github_image.svg" alt="GitHub" class="social-icon github-social-button" title="View on GitHub" />
-                        </a>
-                    </div>
-                    <p class="project-description">Machine Learning application using cubic splines to recognize and synthesize user handwritten characters.</p>
-                    <div class="tech-tags">
-                        <img src="/global-media/react_image.png" alt="React" class="skill-img" title="React" />
-                        <img src="/global-media/python_image.png" alt="Python" class="skill-img" title="Python" />
-                        <img src="/global-media/javascript_image.svg" alt="JavaScript" class="skill-img" title="JavaScript" />
-                        <img src="/global-media/restapi_image.png" alt="RestAPI" class="skill-img" title="RestAPI" />
-                    </div>
-                </div>
-            </div>
-            <div class="project-card" style="border-top: 6px solid #26d33d;">
-                <div class="project-content">
-                    <div class="project-title">
-                        <h3>MyLife Member Services Application (contributor)</h3>
-                        <a href="https://github.com/MyLife-Services/mylife-maht" target="_blank">
-                            <img src="/global-media/github_image.svg" alt="GitHub" class="social-icon github-social-button" title="View on GitHub" />
-                        </a>
-                    </div>
-                    <p class="project-description">Serves as an orchestrated agent for users to preserve human experiences and memories for future generations.</p>
-                    <div class="tech-tags">
-                        <img src="/global-media/azure_image.svg" alt="Azure" class="skill-img" title="Azure" />
-                        <img src="/global-media/javascript_image.svg" alt="JavaScript" class="skill-img" title="JavaScript" />
-                        <img src="/global-media/nodejs_image.svg" alt="Node.js" class="skill-img" title="Node.js" />
-                        <img src="/global-media/openai_image.png" alt="OpenAI SDK" class="skill-img" title="OpenAI SDK" />
-                        <img src="/global-media/mcp_image.svg" alt="Model Context Protocol" class="skill-img" title="Model Context Protocol" />
-                        
-                        
-                    </div>
-                </div>
-            </div>
-            <div class="project-card" style="border-top: 6px solid #b3e227;">
-                <div class="project-content">
-                    <div class="project-title">
-                        <h3>BINGO Tracker</h3>
-                        <a href="https://github.com/ajfrist/BingoTracker" target="_blank">
-                            <img src="/global-media/github_image.svg" alt="GitHub" class="social-icon github-social-button" title="View on GitHub" />
-                        </a>
-                    </div>
-                    <p class="project-description">Android vision application for scanning and tracking BINGO card progress during multi-card BINGO games.</p>
-                    <div class="tech-tags">
-                        <img src="/global-media/react_native_image.png" alt="React Native" class="skill-img" title="React Native" />
-                        <img src="/global-media/typescript_image.png" alt="TypeScript" class="skill-img" title="TypeScript" />
-                        <img src="/global-media/mlkit_image.png" alt="ML Kit" class="skill-img" title="ML Kit" />
-                    </div>
-                </div>
-            </div>
-            <div class="project-card" style="border-top: 6px solid #bba922;">
-                <div class="project-content">
-                    <div class="project-title">
-                        <h3>Basketball Matchup Predictor</h3>
-                        <a href="https://github.com/kebodmk/Landmark-Conference-Prediction-Model" target="_blank">
-                            <img src="/global-media/github_image.svg" alt="GitHub" class="social-icon github-social-button" title="View on GitHub" />
-                        </a>
-                    </div>
-                    <p class="project-description">Predicts outcomes of basketball matchups in the Landmark Conference using statistical models and machine learning.</p>
-                    <div class="tech-tags">
-                        <img src="/global-media/python_image.png" alt="Python" class="skill-img" title="Python" />
-                        <img src="/global-media/jupyter_image.png" alt="Jupyter" class="skill-img" title="Jupyter" />
-                        <img src="/global-media/scikitlearn_image.png" alt="Scikit-learn" class="skill-img" title="Scikit-learn" />
-                        
-                        
-                    </div>
-                </div>
-            </div>
-            <div class="project-card" style="border-top: 6px solid #bb7122;">
-                <div class="project-content">
-                    <div class="project-title">
-                        <h3>Arduino Drone</h3>
-                        <a href="https://github.com/ajfrist/BasicDrone" target="_blank">
-                            <img src="/global-media/github_image.svg" alt="GitHub" class="social-icon github-social-button" title="View on GitHub" />
-                        </a>
-                    </div>
-                    <p class="project-description">Arduino drone with flight control and stabilization using LoRa transceivers.</p>
-                    <div class="tech-tags">
-                        <img src="/global-media/cplusplus_image.png" alt="C++" class="skill-img" title="C++" />
-                        <img src="/global-media/arduino_image.png" alt="Arduino" class="skill-img" title="Arduino" />
-                        <img src="/global-media/blender_image.png" alt="Blender" class="skill-img" title="Blender" />
-                        <img src="/global-media/cura_image.png" alt="Cura" class="skill-img" title="Cura" />
-                    </div>
-                </div>
-            </div>
-        </div>
+        </section>
     </main>
     <footer>
         <p>© <span id="currentYear"></span> Aaron Frist. All rights reserved.</p>

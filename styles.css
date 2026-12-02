@@ -44,6 +44,21 @@ body.dark-mode .project-card {
     color: #e5e7eb;
 }
 
+body.dark-mode .publication-card {
+    background: #23272f;
+    color: #e5e7eb;
+}
+
+body.dark-mode .publication-citation {
+    color: #e5e7eb;
+}
+
+body.dark-mode .publication-citation a,
+body.dark-mode .publication-note a {
+    color: #746eea;
+    font-weight: 600;
+}
+
 body.dark-mode .project-title h3 {
     color: #f3faff;
 }
@@ -176,6 +191,35 @@ section {
 
 section:hover {
     transform: translateY(-5px);
+}
+
+.publications-list {
+    display: grid;
+    gap: 1rem;
+}
+
+.publication-card {
+    background: white;
+    border-left: 6px solid #667eea;
+    border-radius: 1rem;
+    padding: 1.5rem;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+    line-height: 1.6;
+}
+
+.publication-citation {
+    color: #374151;
+}
+
+.publication-citation a,
+.publication-note a {
+    color: #4f46e5;
+    font-weight: 600;
+}
+
+.publication-note {
+    color: #6b7280;
+    margin-top: 0.75rem;
 }
 
 .section-header {
